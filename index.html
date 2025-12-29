@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EF-M4: RECETARIO</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+</head>
+
+<body data-bs-theme="dark">
+  <div class="page">
+    <div class="container">
+      <header class="py-4 shadow-sm m-4">
+        <h1 class="text-center main-title">RECETARIO</h1>
+      </header>
+      <div class="input-group mb-3">
+        <input type="text"  id="search-input" class="form-control" placeholder="¿Qué quieres preparar?" aria-label="¿Que quieres preparar?"
+          aria-describedby="search-button">
+        <button class="btn" type="button" id="search-button">Buscar</button>
+      </div>
+      <section class="results-section">
+        <h2 id="results-title" class="d-none">RECETAS:</h2>
+        <div class="results-content">
+          <div class="row" id="results-container">
+             <!-- aquí se insertan las cards dinámicamente -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+<footer class="footer">
+  <p>EF- M4 Proyecto Integrador Sprint 2</p>
+  <p><strong>Sprint 2: Desarrollo de Funcionalidad y Conexión a API</strong></p>
+</footer>
+
+  <script src="./assets/javascript/app.js"></script>
+</body>
+
+</html>
